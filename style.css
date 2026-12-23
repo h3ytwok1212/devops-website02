@@ -1,0 +1,156 @@
+ * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Sarabun", "Tahoma", sans-serif;
+    color: #334155;
+    background-color: #ffffff;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.narrow {
+    max-width: 720px;
+}
+
+/* Hero Banner */
+.hero {
+    background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 55%, #1e40af 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 56px 20px;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #1e3a8a;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.hero h1 {
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #dbeafe;
+    margin-bottom: 22px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Sections */
+.section {
+    padding: 56px 0;
+    text-align: center;
+}
+
+.section-alt {
+    background-color: #f8fafc;
+}
+
+.section h2 {
+    font-size: 22px;
+    color: #1e3a8a;
+    margin-bottom: 16px;
+}
+
+.section p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* Courses Cards */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 28px 22px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+}
+
+.icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-size: 17px;
+    color: #0284c7;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Footer */
+.footer {
+    background-color: #1e3a8a;
+    color: #e2e8f0;
+    text-align: center;
+    padding: 28px 20px;
+    font-size: 13px;
+}
+
+.footer-title {
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.copyright {
+    margin-top: 10px;
+    color: #93c5fd;
+    font-size: 12px;
+}
+
+@media (max-width: 640px) {
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+}
