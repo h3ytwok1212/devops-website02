@@ -1,4 +1,4 @@
- * {
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -11,7 +11,7 @@ html {
 body {
     font-family: "Sarabun", "Tahoma", sans-serif;
     color: #334155;
-    background-color: #ffffff;
+    background-color: #fffdfd;
     line-height: 1.7;
 }
 
@@ -25,69 +25,79 @@ body {
     max-width: 720px;
 }
 
-/* Hero Banner */
+/* Hero Banner - ไล่เฉดพาสเทลเรนโบว์สว่างๆ */
 .hero {
-    background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 55%, #1e40af 100%);
-    color: #ffffff;
+    background: linear-gradient(125deg, #ffe4e6 0%, #ffedd5 22%, #fef9c3 45%, #dcfce7 68%, #dbeafe 85%, #f3e8ff 100%);
+    color: #1e293b;
     text-align: center;
-    padding: 56px 20px;
+    padding: 64px 20px;
+    border-bottom: 1px solid #f1f5f9;
 }
 
 .badge {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 48px;
-    height: 48px;
-    border-radius: 10px;
-    background-color: rgba(255, 255, 255, 0.95);
-    color: #1e3a8a;
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    background-color: #ffffff;
+    color: #a855f7;
     font-weight: 700;
     font-size: 16px;
-    margin-bottom: 16px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 20px rgba(168, 85, 247, 0.14);
+    border: 2px solid rgba(255, 255, 255, 0.9);
 }
 
 .hero h1 {
     font-size: clamp(26px, 4vw, 38px);
     font-weight: 700;
-    margin-bottom: 8px;
+    color: #1e293b;
+    margin-bottom: 10px;
 }
 
 .subtitle {
     font-size: 16px;
-    color: #dbeafe;
-    margin-bottom: 22px;
+    color: #475569;
+    margin-bottom: 24px;
 }
 
 .btn {
     display: inline-block;
-    padding: 8px 20px;
+    padding: 10px 26px;
     border-radius: 999px;
-    background-color: rgba(255, 255, 255, 0.18);
-    border: 1px solid rgba(255, 255, 255, 0.45);
+    background: linear-gradient(90deg, #f472b6, #a855f7, #60a5fa);
+    border: none;
     color: #ffffff;
     text-decoration: none;
     font-size: 14px;
-    transition: background-color 0.2s ease;
+    font-weight: 600;
+    box-shadow: 0 6px 16px rgba(168, 85, 247, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn:hover {
-    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(168, 85, 247, 0.35);
 }
 
 /* Sections */
 .section {
-    padding: 56px 0;
+    padding: 60px 0;
     text-align: center;
+    background-color: #ffffff;
 }
 
 .section-alt {
-    background-color: #f8fafc;
+    background-color: #fcfaff;
+    border-top: 1px solid #f3e8ff;
+    border-bottom: 1px solid #f3e8ff;
 }
 
 .section h2 {
     font-size: 22px;
-    color: #1e3a8a;
+    color: #1e293b;
     margin-bottom: 16px;
 }
 
@@ -96,7 +106,7 @@ body {
     font-size: 15px;
 }
 
-/* Courses Cards */
+/* Courses Cards - เพิ่มแถบสีรุ้งบางๆ ด้านบนการ์ด */
 .course-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -105,21 +115,39 @@ body {
 }
 
 .card {
+    position: relative;
+    overflow: hidden;
     background-color: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    padding: 28px 22px;
-    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+    border: 1px solid #f1f5f9;
+    border-radius: 16px;
+    padding: 34px 24px 30px;
+    box-shadow: 0 10px 25px rgba(148, 163, 184, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #fb7185, #fbbf24, #34d399, #60a5fa, #a78bfa);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(168, 85, 247, 0.12);
 }
 
 .icon {
-    font-size: 28px;
-    margin-bottom: 12px;
+    font-size: 32px;
+    margin-bottom: 14px;
 }
 
 .card h3 {
-    font-size: 17px;
-    color: #0284c7;
+    font-size: 18px;
+    color: #9333ea;
     margin-bottom: 8px;
 }
 
@@ -128,24 +156,25 @@ body {
     color: #64748b;
 }
 
-/* Footer */
+/* Footer - แถบไล่เฉดอ่อนๆ สบายตา */
 .footer {
-    background-color: #1e3a8a;
-    color: #e2e8f0;
+    background: linear-gradient(90deg, #fff1f2 0%, #faf5ff 50%, #eff6ff 100%);
+    color: #475569;
     text-align: center;
-    padding: 28px 20px;
+    padding: 32px 20px;
     font-size: 13px;
+    border-top: 1px solid #f1f5f9;
 }
 
 .footer-title {
     font-weight: 700;
-    color: #ffffff;
+    color: #1e293b;
     margin-bottom: 4px;
 }
 
 .copyright {
     margin-top: 10px;
-    color: #93c5fd;
+    color: #94a3b8;
     font-size: 12px;
 }
 
